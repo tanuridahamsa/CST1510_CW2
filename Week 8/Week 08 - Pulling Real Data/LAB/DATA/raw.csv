@@ -1,0 +1,100 @@
+id,name,full_name,description,language,stars,forks,open_issues,created_at,updated_at
+2474719,getpython3.com,python/getpython3.com,getpython3.com page and resources.,CSS,46,15,8,2011-09-28T12:30:52Z,2026-09-07T02:12:33Z
+3698918,community-starter-kit,python/community-starter-kit,Collection of resources for Python community organizers,Python,52,23,3,2012-03-12T19:23:37Z,2026-09-09T01:53:00Z
+4241382,psf-docs,python/psf-docs,PSF Docs,Python,23,9,3,2012-05-06T14:19:20Z,2026-08-27T10:32:30Z
+4299040,historic-python-materials,python/historic-python-materials,Contains some old pages from python.org,Python,24,14,0,2012-05-11T16:15:38Z,2026-10-05T07:29:43Z
+4389262,psf-chef,python/psf-chef,Chef configuration and cookbooks for the Python Software Foundation,Ruby,47,34,1,2012-05-21T02:31:56Z,2026-08-27T10:32:28Z
+5630360,psfoutreach,python/psfoutreach,PSF Outreach website,Shell,8,7,9,2012-08-31T15:19:30Z,2026-08-27T10:32:32Z
+6127047,pythondotorg,python/pythondotorg,Source code for python.org,Python,1673,712,27,2012-10-08T16:00:15Z,2026-11-19T18:51:17Z
+7053637,mypy,python/mypy,Optional static typing for Python,Python,20735,3492,3252,2012-12-07T13:30:23Z,2026-11-22T09:58:59Z
+7567351,raspberryio,python/raspberryio,Source code for raspberry.io,Python,229,38,19,2013-01-11T21:29:18Z,2026-08-27T10:32:52Z
+8930173,pycon-code-of-conduct,python/pycon-code-of-conduct,pycon code of conduct,,118,91,7,2013-03-21T14:08:58Z,2026-11-03T12:50:59Z
+13414105,peps,python/peps,Python Enhancement Proposals,reStructuredText,5040,1823,58,2013-10-08T13:27:12Z,2026-11-19T19:04:13Z
+23242304,psf-salt,python/psf-salt,PSF infrastructure configuration,Hurl,125,71,41,2014-08-22T22:49:43Z,2026-11-09T17:13:05Z
+23553472,docsbuild-scripts,python/docsbuild-scripts,Scripts for building the documentation on docs.python.org,Python,83,72,8,2014-09-01T19:29:17Z,2026-11-12T09:49:44Z
+24216135,planet,python/planet,Configuration for Python planets,Python,144,203,38,2014-09-19T04:26:25Z,2026-11-02T09:37:27Z
+24604008,typing,python/typing,Python static typing home. Hosts the documentation and a user help forum.,Python,1784,311,233,2014-09-29T16:54:42Z,2026-11-19T22:54:56Z
+28198936,speed.python.org,python/speed.python.org,,HTML,15,2,0,2014-12-18T19:48:53Z,2026-08-27T10:32:54Z
+31696383,typeshed,python/typeshed,"Collection of library stubs for Python, with static types",Python,5157,2154,445,2015-03-05T04:51:28Z,2026-11-21T21:34:52Z
+33739295,asyncio,python/asyncio,asyncio historical repository,,1081,180,86,2015-04-10T16:41:54Z,2026-11-19T19:32:47Z
+40912239,buildbot,python/buildbot,Fork of BuildBot formerly running on buildbot.python.org,Python,8,7,0,2015-08-17T16:56:20Z,2026-08-27T10:32:04Z
+43700638,psf-packages,python/psf-packages,Packages for the PSF infrastructure,HTML,9,4,1,2015-10-05T17:13:37Z,2026-08-27T10:32:31Z
+51875828,typed_ast,python/typed_ast,Modified fork of CPython's ast module that parses `# type:` comments,C,234,53,1,2016-02-16T22:40:09Z,2026-08-27T10:32:57Z
+54906742,the-knights-who-say-ni,python/the-knights-who-say-ni,CLA enforcement bot for Python organization projects,Python,86,33,0,2016-03-28T16:39:27Z,2026-09-18T23:32:31Z
+58329029,devinabox,python/devinabox,Documentation and tools to help host a sprint on Python core development,Python,19,8,6,2016-05-08T20:03:52Z,2026-08-27T10:32:13Z
+60299360,pythontestdotnet,python/pythontestdotnet,source of pythontest.net (resources used for Python test suite),HTML,15,11,0,2016-06-02T21:42:55Z,2026-09-16T15:41:23Z
+61229691,pythonineducation.org,python/pythonineducation.org,The pythonineducation.org website,HTML,33,27,9,2016-06-15T18:10:10Z,2026-08-27T10:32:51Z
+61442459,tlsproxy,python/tlsproxy,,Python,10,8,0,2016-06-18T16:26:09Z,2026-08-27T10:32:56Z
+63972479,devguide,python/devguide,The Python developer's guide,Python,2114,1095,123,2016-07-22T17:48:56Z,2026-11-19T20:04:39Z
+65913794,overload-sig,python/overload-sig,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",,6,3,3,2016-08-17T14:22:49Z,2026-08-27T10:32:25Z
+65949828,pyperformance,python/pyperformance,Python Performance Benchmark Suite,Python,1044,213,78,2016-08-17T23:43:22Z,2026-11-22T08:52:21Z
+67442350,release-tools,python/release-tools,Scripts for making (C)Python releases,Python,66,49,23,2016-09-05T18:25:11Z,2026-11-13T04:17:23Z
+76080865,core-workflow,python/core-workflow,Issue tracker for CPython's workflow,Python,103,58,9,2016-12-10T00:36:07Z,2026-11-18T17:04:14Z
+80488055,buildmaster-config,python/buildmaster-config,Configuration for buildbot.python.org,Python,61,64,13,2017-01-31T03:29:06Z,2026-11-12T15:56:11Z
+81598961,cpython,python/cpython,The Python programming language,Python,78435,36562,9387,2017-02-10T19:23:51Z,2026-11-22T10:53:31Z
+83239542,docker-bpo,python/docker-bpo,Docker image for bugs.python.org,Python,15,15,2,2017-02-26T20:47:20Z,2026-08-27T10:32:14Z
+87574304,bedevere,python/bedevere,A bot to help identify missing information for CPython pull requests,Python,142,68,15,2017-04-07T18:15:00Z,2026-11-20T11:30:19Z
+92079817,cpython-source-deps,python/cpython-source-deps,Source for packages that the cpython build process depends on,,31,49,0,2017-05-22T17:20:29Z,2026-11-11T16:21:03Z
+92080048,cpython-bin-deps,python/cpython-bin-deps,Binaries that the cpython build process depends on,,31,37,0,2017-05-22T17:22:58Z,2026-08-27T10:32:10Z
+92097535,python-docs-fr,python/python-docs-fr,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,Python,355,260,2,2017-05-22T20:40:58Z,2026-11-19T20:28:36Z
+93341818,python-docs-theme,python/python-docs-theme,Sphinx theme for Python documentation,CSS,90,82,15,2017-06-04T21:14:32Z,2026-11-04T21:24:32Z
+94006355,python-docs-hu,python/python-docs-hu,Hungarian Translation of the Python Documentation,,13,8,0,2017-06-11T13:32:05Z,2026-08-27T10:32:39Z
+94006436,python-docs-ja,python/python-docs-ja,Japanese Translation of the Python Documentation,Python,75,39,0,2017-06-11T13:33:21Z,2026-11-12T00:49:36Z
+94006508,python-docs-bn-in,python/python-docs-bn-in,Bengali Translation of the Python Documentation,Makefile,7,3,5,2017-06-11T13:34:47Z,2026-10-21T02:54:12Z
+95158375,python-docs-pt-br,python/python-docs-pt-br,Brazilian Portuguese translation of the Python Documentation,Python,166,44,18,2017-06-22T21:33:42Z,2026-11-07T22:29:41Z
+95175803,psf-infra-meta,python/psf-infra-meta,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),,12,7,44,2017-06-23T02:32:37Z,2026-08-27T10:32:30Z
+99449805,consul-operator,python/consul-operator,A kubernetes operator for consul,Go,19,5,2,2017-08-05T21:57:14Z,2026-08-27T10:32:08Z
+100368452,redistributor-guide,python/redistributor-guide,Guidance & recommendations for anyone publishing their own binary builds of CPython,,9,3,1,2017-08-15T10:53:53Z,2026-08-27T10:32:53Z
+100623862,psf-community-resources,python/psf-community-resources,Short guides to PSF-related resources,,14,5,7,2017-08-17T16:27:10Z,2026-08-27T10:32:29Z
+102508556,miss-islington,python/miss-islington,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,Python,117,46,4,2017-09-05T17:06:04Z,2026-11-11T17:46:37Z
+114343554,bpo-builder,python/bpo-builder,bugs.python.org builder image & other deployment artifacts,Python,8,4,5,2017-12-15T08:00:38Z,2026-08-27T10:32:03Z
+117242222,python-docs-ko,python/python-docs-ko,Korean translation of the Python documentation,,78,57,377,2018-01-12T13:07:00Z,2026-10-14T08:40:48Z
+127166423,python-dev-survey,python/python-dev-survey,Place for gathering feedback from the public on the Python Developers Survey,,12,2,12,2018-03-28T16:12:03Z,2026-08-27T10:32:35Z
+137490374,bugs.python.org,python/bugs.python.org,Meta-issue tracker for bugs.python.org,,13,6,4,2018-06-15T13:23:47Z,2026-08-27T10:32:04Z
+138458545,python-docs-zh-tw,python/python-docs-zh-tw,Traditional Chinese (zh-tw) translation of the Python Documentation,Python,287,231,50,2018-06-24T06:19:52Z,2026-11-16T16:16:31Z
+148399527,blurb_it,python/blurb_it,`blurb add` over the internet,Python,35,24,8,2018-09-12T00:53:09Z,2026-11-01T04:16:46Z
+154145163,python-docs-zh-cn,python/python-docs-zh-cn,Simplified Chinese translation of the Python documentation,,472,107,8,2018-10-22T13:03:51Z,2026-11-20T03:30:27Z
+165752308,mypy_extensions,python/mypy_extensions,Extensions for mypy,Python,157,42,8,2019-01-14T23:37:26Z,2026-11-15T07:46:19Z
+170376737,steering-council,python/steering-council,Communications from the Steering Council,Makefile,183,36,11,2019-02-12T19:18:46Z,2026-11-15T11:56:49Z
+172050043,codespeed,python/codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,Python,41,23,13,2019-02-22T10:53:30Z,2026-11-11T00:01:59Z
+182553592,python-docs-it,python/python-docs-it,Italian translation of the Python documentation.,,16,13,5,2019-04-21T15:55:34Z,2026-08-27T10:32:40Z
+185224402,python-docs-es,python/python-docs-es,Spanish translation of the Python documentation.,Python,372,417,443,2019-05-06T15:33:13Z,2026-11-19T21:23:08Z
+189480743,cherry-picker,python/cherry-picker,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,Python,66,53,16,2019-05-30T20:49:46Z,2026-11-12T15:23:01Z
+189506228,.github,python/.github,Organization-wide GitHub settings,,15,35,3,2019-05-31T01:27:21Z,2026-09-07T18:43:54Z
+214049428,python-docs-id,python/python-docs-id,Terjemahan Bahasa Indonesia untuk Dokumentasi Python,Python,82,28,5,2019-10-10T00:18:41Z,2026-11-22T08:51:02Z
+227235970,python-docs-pl,python/python-docs-pl,Polskie tłumaczenie dokumentacji Pythona,Python,60,17,6,2019-12-10T23:37:12Z,2026-11-20T10:47:27Z
+228462148,exceptiongroups,python/exceptiongroups,An early draft of a PEP around Exception Groups in Python,,23,3,2,2019-12-16T19:41:57Z,2026-08-27T10:32:17Z
+237821775,hugs.python.org,python/hugs.python.org,,,11,3,1,2020-02-02T19:09:38Z,2026-08-27T10:32:19Z
+242158882,tzdata,python/tzdata,Python package wrapping the IANA time zone database,Python,125,27,7,2020-02-21T14:32:53Z,2026-11-20T10:47:28Z
+269418584,pythoncapi-compat,python/pythoncapi-compat,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.,C++,112,43,0,2020-06-04T17:09:06Z,2026-11-04T22:03:42Z
+285913947,core-sprint,python/core-sprint,Repo for Virtual Core Dev Sprint 2020,Python,18,16,2,2020-08-07T20:19:04Z,2026-08-27T10:32:08Z
+306147182,importlib_resources,python/importlib_resources,Backport of the importlib.resources module,Python,75,54,12,2020-10-21T21:02:58Z,2026-11-15T08:26:12Z
+306448340,importlib_metadata,python/importlib_metadata,Library to access metadata for Python packages,Python,143,106,16,2020-10-22T20:13:11Z,2026-11-15T07:46:18Z
+309193997,pootle-python-org-backup,python/pootle-python-org-backup,,Python,6,5,0,2020-11-01T21:41:47Z,2026-08-27T10:32:27Z
+329680286,language-summit,python/language-summit,Resources for the annual Python Language Summit,,9,2,0,2021-01-14T17:01:30Z,2026-09-07T18:44:51Z
+358684955,docs-community,python/docs-community,Community management for documentation contributors and the Docs Workgroup,Makefile,56,29,21,2021-04-16T18:19:40Z,2026-11-21T08:35:46Z
+389008456,discord-bot,python/discord-bot,Discord Bot for Core Devs Discord server,Python,25,10,4,2021-07-24T05:21:05Z,2026-08-27T10:32:14Z
+439623558,python-docs-tr,python/python-docs-tr,Turkish Translation of the Python Documentation,Python,128,49,34,2021-12-18T13:34:26Z,2026-10-12T09:06:41Z
+494077289,typing_extensions,python/typing_extensions,Backported and experimental type hints for Python,Python,596,155,19,2022-05-19T13:12:25Z,2026-11-21T21:35:32Z
+504323168,python-docs-uk,python/python-docs-uk,Ukrainian translation of the Python Documentation,Makefile,33,15,12,2022-06-16T22:26:58Z,2026-08-27T10:32:47Z
+656847333,bench_runner,python/bench_runner,Code for running pyperformance benchmarks on Github Action runners,Python,10,12,18,2023-06-21T19:07:30Z,2026-11-16T18:40:36Z
+724378571,typing-council,python/typing-council,Decisions by the Python Typing Council,,57,3,5,2023-11-28T00:34:08Z,2026-10-15T14:13:32Z
+735568182,python-docs-ru,python/python-docs-ru,Russian Translation of the Python Docs,,21,6,1,2023-12-25T11:39:35Z,2026-11-03T12:45:57Z
+740726840,editorial-board,python/editorial-board,Communications of the Python Documentation Editorial Board,HTML,14,3,8,2024-01-08T23:57:46Z,2026-11-12T15:47:23Z
+772031619,python-docs-el,python/python-docs-el,Greek Translation of the Python Documentation,Python,30,25,856,2024-03-14T12:05:47Z,2026-08-27T10:32:36Z
+775007678,blurb,python/blurb,Command-line tool to manage CPython Misc/NEWS.d entries,Python,23,16,4,2024-03-20T15:41:45Z,2026-11-08T20:49:57Z
+819981950,webhook-mailer,python/webhook-mailer,GitHub Webhooks -> Email,Python,4,4,0,2024-06-25T15:03:10Z,2026-08-27T10:33:00Z
+821105577,psrt-ghsa-bot,python/psrt-ghsa-bot,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories,Python,7,4,10,2024-06-27T20:31:00Z,2026-11-05T16:18:49Z
+861901369,cpython-devcontainers,python/cpython-devcontainers,Repository for devcontainers of CPython,Dockerfile,16,28,2,2024-09-23T17:42:22Z,2026-11-02T22:59:05Z
+930032802,python-docs-fa,python/python-docs-fa,Farsi (Persian) translation of the official Python documentation,Python,107,19,33,2025-02-10T00:01:14Z,2026-11-15T23:36:36Z
+942644792,python-docs-ro,python/python-docs-ro,O traducere în românește a documentației Python.,PowerShell,3,4,0,2025-03-04T12:45:13Z,2026-08-27T10:32:44Z
+974364212,pymanager,python/pymanager,The Python Install Manager (for Windows),Python,376,84,25,2025-04-28T16:59:04Z,2026-11-17T08:20:24Z
+1006259285,memory.python.org,python/memory.python.org,A memory benchmarking and analysis tool for CPython development,Python,19,9,9,2025-06-21T21:12:24Z,2026-08-27T10:32:22Z
+1037538655,python-docs-sv,python/python-docs-sv,Sweedish Translation of the Python Documentation,,2,1,0,2025-08-13T18:16:02Z,2026-08-27T10:32:45Z
+1075604713,prebuilt-cpython,python/prebuilt-cpython,Repository for discussing/planning prebuilt binaries of CPython,Python,33,11,3,2025-10-13T18:18:24Z,2026-11-09T18:32:11Z
+1098149642,library-fuzzers,python/library-fuzzers,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib",Python,7,11,18,2025-11-17T10:16:26Z,2026-11-05T08:14:41Z
+1156848641,python-insider-blog,python/python-insider-blog,,Astro,32,14,12,2026-02-13T05:49:21Z,2026-11-10T22:07:19Z
+1266055386,python-docs-pa,python/python-docs-pa,Punjabi (India) translation of the Python Documentation.,,6,4,11,2026-06-11T09:35:22Z,2026-11-12T20:26:41Z
+1361702516,python-docs-de,python/python-docs-de,German translation of the Python Documentation,Python,1,2,0,2026-09-08T17:28:15Z,2026-11-09T06:05:29Z
+1367449019,turtle-translations,python/turtle-translations,Translations of the docstrings of Python's 'turtle' module.,Python,2,2,2,2026-09-12T15:57:14Z,2026-10-17T23:04:04Z
+1376359880,packaging-council,python/packaging-council,Public Records from the Python Packaging Council,,6,4,6,2026-09-18T19:40:04Z,2026-11-20T18:46:36Z
