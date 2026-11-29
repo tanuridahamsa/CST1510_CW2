@@ -17,7 +17,6 @@ RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
 
 # ---- The functions ----------------------------------------------------------
 
-
 def get_data(url, params):
     """Ask the API for data. Returns the JSON reply, or None if something went wrong."""
     try:
