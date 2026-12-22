@@ -5,8 +5,8 @@ import requests
 
 # ---- Settings: the only part you change for your own data ----------------
 
-URL = "https://api.github.com/orgs/python/repos"
-PARAMS = {"per_page": 100}
+URL = "https://api.github.com/orgs/rapid7/repos"
+PARAMS = {"per_page": 100, "sort": "updated", "direction": "desc"}
 RECORDS_KEY = None                # the key that holds the list of records (None if the reply is already a list)
 
 RENAME = {"stargazers_count": "stars"}                       # ugly column name -> short column name
