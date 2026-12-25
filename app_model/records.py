@@ -9,11 +9,42 @@ import pandas as pd
 
 TABLE = "records"
 
+class Repository:     #This class represents an individual GitHub repository
+    def __init__(self, name, language, stars, forks, open_issues):
+        self.name = name      #This will initialise the attributes of the repository
+        self.language = language
+        self.stars = stars
+        self.forks = forks
+        self.open_issues = open_issues
+
+    def get_open_issues(self):      #This will return the number of open issues
+        return self.open_issues
+
+    def issues_status(self):    #This will categorise repositories based on their number of open issues
+        if self.open_issues >= 100:
+            return "High"
+
+        elif self.open_issues >= 50:
+            return "Moderate"
+
+        else:
+            return "Low"
+
+    def is_valid(self):     #This will validate the repository information
+        if self.name.strip() == "" or self.language.strip() == "":
+            return False    #This will reject empty repository names or languages
+
+        elif self.stars < 0 or self.forks < 0 or self.open_issues < 0:
+            return False    #This will reject negative numerical values
+
+        else:
+            return True
+
 
 def load_csv(conn, csv_path):
     """Copy a CSV file into the records table (replacing what was there). Returns the number of rows."""
-    df = pd.read_csv(csv_path)
-    df.to_sql(TABLE, conn, if_exists="replace", index=False)
+    df = pd.read_csv(csv_path)      #This will read the CSV file into a DataFrame
+    df.to_sql(TABLE, conn, if_exists="replace", index=False)    #This will store the data in the SQLite database
     return len(df)
 
 
@@ -29,7 +60,7 @@ def get_all_records(conn):
     return pd.read_sql(f"SELECT rowid AS row_id, * FROM {TABLE}", conn)
 
 
-def count_records(conn):
+def count_records(conn):    #This will return the total number of repository records
     cur = conn.cursor()
     cur.execute(f"SELECT COUNT(*) FROM {TABLE}")
     return cur.fetchone()[0]
@@ -53,17 +84,17 @@ def add_record(conn, values):
     for column in values:
         _check_column(conn, column)
     names = ", ".join(values)
-    marks = ", ".join("?" for _ in values)
+    marks = ", ".join("?" for _ in values)    #This will create placeholders for the values
     cur = conn.cursor()
     cur.execute(f"INSERT INTO {TABLE} ({names}) VALUES ({marks})", tuple(values.values()))
-    conn.commit()
+    conn.commit()     #This will save the changes to the database
 
 
 def update_record(conn, row_id, column, value):
     """UPDATE one value in one row. Returns how many rows changed (0 if the row_id does not exist)."""
     _check_column(conn, column)
     cur = conn.cursor()
-    cur.execute(f"UPDATE {TABLE} SET {column} = ? WHERE rowid = ?", (value, row_id))
+    cur.execute(f"UPDATE {TABLE} SET {column} = ? WHERE rowid = ?", (value, row_id))    #This will update a specific repository record by using its row ID
     conn.commit()
     return cur.rowcount
 
@@ -71,6 +102,6 @@ def update_record(conn, row_id, column, value):
 def delete_record(conn, row_id):
     """DELETE one row. Returns how many rows were deleted."""
     cur = conn.cursor()
-    cur.execute(f"DELETE FROM {TABLE} WHERE rowid = ?", (row_id,))
+    cur.execute(f"DELETE FROM {TABLE} WHERE rowid = ?", (row_id,))    #This will delete a specific repository record by using its row ID
     conn.commit()
     return cur.rowcount

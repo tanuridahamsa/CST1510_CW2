@@ -14,9 +14,9 @@ import bcrypt
 
 def generate_hash(password):
     """Turn a password into a bcrypt hash (returned as text)."""
-    byte_password = password.encode("utf-8")
-    salt = bcrypt.gensalt()
-    hashed = bcrypt.hashpw(byte_password, salt)
+    byte_password = password.encode("utf-8")    #This will convert the password into bytes
+    salt = bcrypt.gensalt()      #This will generate a random salt for password hashing
+    hashed = bcrypt.hashpw(byte_password, salt)     #This will generate the password hash
     return hashed.decode("utf-8")
 
 
@@ -24,13 +24,25 @@ def is_valid_hash(password, hashed):
     """True if the password matches the stored hash."""
     return bcrypt.checkpw(password.encode("utf-8"), hashed.encode("utf-8"))
 
+# ---- User class ------------------------------------------------------------
+
+class User:     #This class will represent an individual user account
+    def __init__(self, user_id, username, password_hash, role):
+        self.user_id = user_id    #This will initialise the attributes of the user
+        self.username = username
+        self.password_hash = password_hash
+        self.role = role
+
+    def verify_password(self, password):      #This will check if the entered password matches the stored hash
+        return is_valid_hash(password, self.password_hash)
+
 
 # ---- SQL: create, read, update, delete -------------------------------------
 
 def add_user(conn, username, password_hash, role="user"):
     """INSERT one user. Raises sqlite3.IntegrityError if the username is taken."""
     cur = conn.cursor()
-    cur.execute(
+    cur.execute(     #This will store the username, password hash and role in the database
         "INSERT INTO users (username, password_hash, role) VALUES (?, ?, ?)",
         (username, password_hash, role),
     )
@@ -69,13 +81,13 @@ def delete_user(conn, username):
 
 def register_user(conn, username, password):
     """Add a new user. Returns (True or False, a message)."""
-    username = username.strip()
-    if username == "":
+    username = username.strip()   #This will remove any unnecessary spaces from the beginning and end of the username
+    if username == "":    #This will stop users from registering with an empty username
         return False, "Username cannot be empty."
-    if len(password) < 8:
+    if len(password) < 8:   #This will make sure that the password contains at least 8 characters
         return False, "Password must be at least 8 characters."
     try:
-        add_user(conn, username, generate_hash(password))
+        add_user(conn, username, generate_hash(password))     #This will hash the password before storing the account information
     except sqlite3.IntegrityError:          # the UNIQUE rule on username
         return False, "That username is already taken."
     return True, "Registered. You can log in now."
@@ -83,9 +95,14 @@ def register_user(conn, username, password):
 
 def login_user(conn, username, password):
     """Check a username and password. Returns (True or False, a message)."""
-    user = get_user(conn, username.strip())
-    if user is not None and is_valid_hash(password, user[2]):
-        return True, "Welcome back!"
+    user_data = get_user(conn, username.strip())   #This will retrieve the user's information from the database
+
+    if user_data is not None:
+        user = User(*user_data)     #This will create a User object using the retrieved account information
+
+        if user.verify_password(password):    #This will verify the user's password before allowing access
+            return True, "Welcome back!"
+    
     return False, "Wrong username or password."      # same message for both problems
 
 
@@ -97,7 +114,7 @@ def migrate_users_file(conn, path):
     with open(path, "r") as file:
         for line in file:
             name, password_hash = line.strip().split(",", 1)
-            if get_user(conn, name) is None:
+            if get_user(conn, name) is None:      #This will prevent any duplicate user accounts when transferring user data to the database
                 add_user(conn, name, password_hash)
                 added += 1
     return added
