@@ -1,0 +1,16 @@
+[
+  "01_pytest_basics.py::test_clean_answer_messy_input",
+  "01_pytest_basics.py::test_severity_edge_cases",
+  "01_pytest_basics.py::test_status_exactly_at_limit",
+  "01_pytest_basics.py::test_status_exactly_at_warning",
+  "01_pytest_basics.py::test_status_just_below_issues",
+  "01_pytest_basics.py::test_status_just_below_warning",
+  "01_pytest_basics.py::test_status_ok",
+  "01_pytest_basics.py::test_status_over_limit",
+  "01_pytest_basics.py::test_status_warning",
+  "01_pytest_basics.py::test_status_with_custom_limit",
+  "03_tmp_path_and_a_fake_client.py::test_ask_returns_the_reply_and_sends_the_question",
+  "03_tmp_path_and_a_fake_client.py::test_missing_file_gives_an_empty_list",
+  "03_tmp_path_and_a_fake_client.py::test_notes_are_saved_and_loaded",
+  "03_tmp_path_and_a_fake_client.py::test_two_notes_in_same_order"
+]
