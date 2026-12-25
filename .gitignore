@@ -5,6 +5,7 @@ __pycache__/
 .DS_Store
 .env
 DATA/app.db
-DATA/users.txt
-.streamlit/secrets.toml
+users.txt
+secrets.toml
 practice/
+*.db
