@@ -1,100 +1,101 @@
 id,name,full_name,description,language,stars,forks,open_issues,created_at,updated_at
-2474719,getpython3.com,python/getpython3.com,getpython3.com page and resources.,CSS,46,15,8,2011-09-28T12:30:52Z,2026-09-07T02:12:33Z
-3698918,community-starter-kit,python/community-starter-kit,Collection of resources for Python community organizers,Python,52,23,3,2012-03-12T19:23:37Z,2026-09-09T01:53:00Z
-4241382,psf-docs,python/psf-docs,PSF Docs,Python,23,9,3,2012-05-06T14:19:20Z,2026-08-27T10:32:30Z
-4299040,historic-python-materials,python/historic-python-materials,Contains some old pages from python.org,Python,24,14,0,2012-05-11T16:15:38Z,2026-10-05T07:29:43Z
-4389262,psf-chef,python/psf-chef,Chef configuration and cookbooks for the Python Software Foundation,Ruby,47,34,1,2012-05-21T02:31:56Z,2026-08-27T10:32:28Z
-5630360,psfoutreach,python/psfoutreach,PSF Outreach website,Shell,8,7,9,2012-08-31T15:19:30Z,2026-08-27T10:32:32Z
-6127047,pythondotorg,python/pythondotorg,Source code for python.org,Python,1673,712,27,2012-10-08T16:00:15Z,2026-11-19T18:51:17Z
-7053637,mypy,python/mypy,Optional static typing for Python,Python,20735,3492,3252,2012-12-07T13:30:23Z,2026-11-22T09:58:59Z
-7567351,raspberryio,python/raspberryio,Source code for raspberry.io,Python,229,38,19,2013-01-11T21:29:18Z,2026-08-27T10:32:52Z
-8930173,pycon-code-of-conduct,python/pycon-code-of-conduct,pycon code of conduct,,118,91,7,2013-03-21T14:08:58Z,2026-11-03T12:50:59Z
-13414105,peps,python/peps,Python Enhancement Proposals,reStructuredText,5040,1823,58,2013-10-08T13:27:12Z,2026-11-19T19:04:13Z
-23242304,psf-salt,python/psf-salt,PSF infrastructure configuration,Hurl,125,71,41,2014-08-22T22:49:43Z,2026-11-09T17:13:05Z
-23553472,docsbuild-scripts,python/docsbuild-scripts,Scripts for building the documentation on docs.python.org,Python,83,72,8,2014-09-01T19:29:17Z,2026-11-12T09:49:44Z
-24216135,planet,python/planet,Configuration for Python planets,Python,144,203,38,2014-09-19T04:26:25Z,2026-11-02T09:37:27Z
-24604008,typing,python/typing,Python static typing home. Hosts the documentation and a user help forum.,Python,1784,311,233,2014-09-29T16:54:42Z,2026-11-19T22:54:56Z
-28198936,speed.python.org,python/speed.python.org,,HTML,15,2,0,2014-12-18T19:48:53Z,2026-08-27T10:32:54Z
-31696383,typeshed,python/typeshed,"Collection of library stubs for Python, with static types",Python,5157,2154,445,2015-03-05T04:51:28Z,2026-11-21T21:34:52Z
-33739295,asyncio,python/asyncio,asyncio historical repository,,1081,180,86,2015-04-10T16:41:54Z,2026-11-19T19:32:47Z
-40912239,buildbot,python/buildbot,Fork of BuildBot formerly running on buildbot.python.org,Python,8,7,0,2015-08-17T16:56:20Z,2026-08-27T10:32:04Z
-43700638,psf-packages,python/psf-packages,Packages for the PSF infrastructure,HTML,9,4,1,2015-10-05T17:13:37Z,2026-08-27T10:32:31Z
-51875828,typed_ast,python/typed_ast,Modified fork of CPython's ast module that parses `# type:` comments,C,234,53,1,2016-02-16T22:40:09Z,2026-08-27T10:32:57Z
-54906742,the-knights-who-say-ni,python/the-knights-who-say-ni,CLA enforcement bot for Python organization projects,Python,86,33,0,2016-03-28T16:39:27Z,2026-09-18T23:32:31Z
-58329029,devinabox,python/devinabox,Documentation and tools to help host a sprint on Python core development,Python,19,8,6,2016-05-08T20:03:52Z,2026-08-27T10:32:13Z
-60299360,pythontestdotnet,python/pythontestdotnet,source of pythontest.net (resources used for Python test suite),HTML,15,11,0,2016-06-02T21:42:55Z,2026-09-16T15:41:23Z
-61229691,pythonineducation.org,python/pythonineducation.org,The pythonineducation.org website,HTML,33,27,9,2016-06-15T18:10:10Z,2026-08-27T10:32:51Z
-61442459,tlsproxy,python/tlsproxy,,Python,10,8,0,2016-06-18T16:26:09Z,2026-08-27T10:32:56Z
-63972479,devguide,python/devguide,The Python developer's guide,Python,2114,1095,123,2016-07-22T17:48:56Z,2026-11-19T20:04:39Z
-65913794,overload-sig,python/overload-sig,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",,6,3,3,2016-08-17T14:22:49Z,2026-08-27T10:32:25Z
-65949828,pyperformance,python/pyperformance,Python Performance Benchmark Suite,Python,1044,213,78,2016-08-17T23:43:22Z,2026-11-22T08:52:21Z
-67442350,release-tools,python/release-tools,Scripts for making (C)Python releases,Python,66,49,23,2016-09-05T18:25:11Z,2026-11-13T04:17:23Z
-76080865,core-workflow,python/core-workflow,Issue tracker for CPython's workflow,Python,103,58,9,2016-12-10T00:36:07Z,2026-11-18T17:04:14Z
-80488055,buildmaster-config,python/buildmaster-config,Configuration for buildbot.python.org,Python,61,64,13,2017-01-31T03:29:06Z,2026-11-12T15:56:11Z
-81598961,cpython,python/cpython,The Python programming language,Python,78435,36562,9387,2017-02-10T19:23:51Z,2026-11-22T10:53:31Z
-83239542,docker-bpo,python/docker-bpo,Docker image for bugs.python.org,Python,15,15,2,2017-02-26T20:47:20Z,2026-08-27T10:32:14Z
-87574304,bedevere,python/bedevere,A bot to help identify missing information for CPython pull requests,Python,142,68,15,2017-04-07T18:15:00Z,2026-11-20T11:30:19Z
-92079817,cpython-source-deps,python/cpython-source-deps,Source for packages that the cpython build process depends on,,31,49,0,2017-05-22T17:20:29Z,2026-11-11T16:21:03Z
-92080048,cpython-bin-deps,python/cpython-bin-deps,Binaries that the cpython build process depends on,,31,37,0,2017-05-22T17:22:58Z,2026-08-27T10:32:10Z
-92097535,python-docs-fr,python/python-docs-fr,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,Python,355,260,2,2017-05-22T20:40:58Z,2026-11-19T20:28:36Z
-93341818,python-docs-theme,python/python-docs-theme,Sphinx theme for Python documentation,CSS,90,82,15,2017-06-04T21:14:32Z,2026-11-04T21:24:32Z
-94006355,python-docs-hu,python/python-docs-hu,Hungarian Translation of the Python Documentation,,13,8,0,2017-06-11T13:32:05Z,2026-08-27T10:32:39Z
-94006436,python-docs-ja,python/python-docs-ja,Japanese Translation of the Python Documentation,Python,75,39,0,2017-06-11T13:33:21Z,2026-11-12T00:49:36Z
-94006508,python-docs-bn-in,python/python-docs-bn-in,Bengali Translation of the Python Documentation,Makefile,7,3,5,2017-06-11T13:34:47Z,2026-10-21T02:54:12Z
-95158375,python-docs-pt-br,python/python-docs-pt-br,Brazilian Portuguese translation of the Python Documentation,Python,166,44,18,2017-06-22T21:33:42Z,2026-11-07T22:29:41Z
-95175803,psf-infra-meta,python/psf-infra-meta,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),,12,7,44,2017-06-23T02:32:37Z,2026-08-27T10:32:30Z
-99449805,consul-operator,python/consul-operator,A kubernetes operator for consul,Go,19,5,2,2017-08-05T21:57:14Z,2026-08-27T10:32:08Z
-100368452,redistributor-guide,python/redistributor-guide,Guidance & recommendations for anyone publishing their own binary builds of CPython,,9,3,1,2017-08-15T10:53:53Z,2026-08-27T10:32:53Z
-100623862,psf-community-resources,python/psf-community-resources,Short guides to PSF-related resources,,14,5,7,2017-08-17T16:27:10Z,2026-08-27T10:32:29Z
-102508556,miss-islington,python/miss-islington,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,Python,117,46,4,2017-09-05T17:06:04Z,2026-11-11T17:46:37Z
-114343554,bpo-builder,python/bpo-builder,bugs.python.org builder image & other deployment artifacts,Python,8,4,5,2017-12-15T08:00:38Z,2026-08-27T10:32:03Z
-117242222,python-docs-ko,python/python-docs-ko,Korean translation of the Python documentation,,78,57,377,2018-01-12T13:07:00Z,2026-10-14T08:40:48Z
-127166423,python-dev-survey,python/python-dev-survey,Place for gathering feedback from the public on the Python Developers Survey,,12,2,12,2018-03-28T16:12:03Z,2026-08-27T10:32:35Z
-137490374,bugs.python.org,python/bugs.python.org,Meta-issue tracker for bugs.python.org,,13,6,4,2018-06-15T13:23:47Z,2026-08-27T10:32:04Z
-138458545,python-docs-zh-tw,python/python-docs-zh-tw,Traditional Chinese (zh-tw) translation of the Python Documentation,Python,287,231,50,2018-06-24T06:19:52Z,2026-11-16T16:16:31Z
-148399527,blurb_it,python/blurb_it,`blurb add` over the internet,Python,35,24,8,2018-09-12T00:53:09Z,2026-11-01T04:16:46Z
-154145163,python-docs-zh-cn,python/python-docs-zh-cn,Simplified Chinese translation of the Python documentation,,472,107,8,2018-10-22T13:03:51Z,2026-11-20T03:30:27Z
-165752308,mypy_extensions,python/mypy_extensions,Extensions for mypy,Python,157,42,8,2019-01-14T23:37:26Z,2026-11-15T07:46:19Z
-170376737,steering-council,python/steering-council,Communications from the Steering Council,Makefile,183,36,11,2019-02-12T19:18:46Z,2026-11-15T11:56:49Z
-172050043,codespeed,python/codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,Python,41,23,13,2019-02-22T10:53:30Z,2026-11-11T00:01:59Z
-182553592,python-docs-it,python/python-docs-it,Italian translation of the Python documentation.,,16,13,5,2019-04-21T15:55:34Z,2026-08-27T10:32:40Z
-185224402,python-docs-es,python/python-docs-es,Spanish translation of the Python documentation.,Python,372,417,443,2019-05-06T15:33:13Z,2026-11-19T21:23:08Z
-189480743,cherry-picker,python/cherry-picker,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,Python,66,53,16,2019-05-30T20:49:46Z,2026-11-12T15:23:01Z
-189506228,.github,python/.github,Organization-wide GitHub settings,,15,35,3,2019-05-31T01:27:21Z,2026-09-07T18:43:54Z
-214049428,python-docs-id,python/python-docs-id,Terjemahan Bahasa Indonesia untuk Dokumentasi Python,Python,82,28,5,2019-10-10T00:18:41Z,2026-11-22T08:51:02Z
-227235970,python-docs-pl,python/python-docs-pl,Polskie tłumaczenie dokumentacji Pythona,Python,60,17,6,2019-12-10T23:37:12Z,2026-11-20T10:47:27Z
-228462148,exceptiongroups,python/exceptiongroups,An early draft of a PEP around Exception Groups in Python,,23,3,2,2019-12-16T19:41:57Z,2026-08-27T10:32:17Z
-237821775,hugs.python.org,python/hugs.python.org,,,11,3,1,2020-02-02T19:09:38Z,2026-08-27T10:32:19Z
-242158882,tzdata,python/tzdata,Python package wrapping the IANA time zone database,Python,125,27,7,2020-02-21T14:32:53Z,2026-11-20T10:47:28Z
-269418584,pythoncapi-compat,python/pythoncapi-compat,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.,C++,112,43,0,2020-06-04T17:09:06Z,2026-11-04T22:03:42Z
-285913947,core-sprint,python/core-sprint,Repo for Virtual Core Dev Sprint 2020,Python,18,16,2,2020-08-07T20:19:04Z,2026-08-27T10:32:08Z
-306147182,importlib_resources,python/importlib_resources,Backport of the importlib.resources module,Python,75,54,12,2020-10-21T21:02:58Z,2026-11-15T08:26:12Z
-306448340,importlib_metadata,python/importlib_metadata,Library to access metadata for Python packages,Python,143,106,16,2020-10-22T20:13:11Z,2026-11-15T07:46:18Z
-309193997,pootle-python-org-backup,python/pootle-python-org-backup,,Python,6,5,0,2020-11-01T21:41:47Z,2026-08-27T10:32:27Z
-329680286,language-summit,python/language-summit,Resources for the annual Python Language Summit,,9,2,0,2021-01-14T17:01:30Z,2026-09-07T18:44:51Z
-358684955,docs-community,python/docs-community,Community management for documentation contributors and the Docs Workgroup,Makefile,56,29,21,2021-04-16T18:19:40Z,2026-11-21T08:35:46Z
-389008456,discord-bot,python/discord-bot,Discord Bot for Core Devs Discord server,Python,25,10,4,2021-07-24T05:21:05Z,2026-08-27T10:32:14Z
-439623558,python-docs-tr,python/python-docs-tr,Turkish Translation of the Python Documentation,Python,128,49,34,2021-12-18T13:34:26Z,2026-10-12T09:06:41Z
-494077289,typing_extensions,python/typing_extensions,Backported and experimental type hints for Python,Python,596,155,19,2022-05-19T13:12:25Z,2026-11-21T21:35:32Z
-504323168,python-docs-uk,python/python-docs-uk,Ukrainian translation of the Python Documentation,Makefile,33,15,12,2022-06-16T22:26:58Z,2026-08-27T10:32:47Z
-656847333,bench_runner,python/bench_runner,Code for running pyperformance benchmarks on Github Action runners,Python,10,12,18,2023-06-21T19:07:30Z,2026-11-16T18:40:36Z
-724378571,typing-council,python/typing-council,Decisions by the Python Typing Council,,57,3,5,2023-11-28T00:34:08Z,2026-10-15T14:13:32Z
-735568182,python-docs-ru,python/python-docs-ru,Russian Translation of the Python Docs,,21,6,1,2023-12-25T11:39:35Z,2026-11-03T12:45:57Z
-740726840,editorial-board,python/editorial-board,Communications of the Python Documentation Editorial Board,HTML,14,3,8,2024-01-08T23:57:46Z,2026-11-12T15:47:23Z
-772031619,python-docs-el,python/python-docs-el,Greek Translation of the Python Documentation,Python,30,25,856,2024-03-14T12:05:47Z,2026-08-27T10:32:36Z
-775007678,blurb,python/blurb,Command-line tool to manage CPython Misc/NEWS.d entries,Python,23,16,4,2024-03-20T15:41:45Z,2026-11-08T20:49:57Z
-819981950,webhook-mailer,python/webhook-mailer,GitHub Webhooks -> Email,Python,4,4,0,2024-06-25T15:03:10Z,2026-08-27T10:33:00Z
-821105577,psrt-ghsa-bot,python/psrt-ghsa-bot,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories,Python,7,4,10,2024-06-27T20:31:00Z,2026-11-05T16:18:49Z
-861901369,cpython-devcontainers,python/cpython-devcontainers,Repository for devcontainers of CPython,Dockerfile,16,28,2,2024-09-23T17:42:22Z,2026-11-02T22:59:05Z
-930032802,python-docs-fa,python/python-docs-fa,Farsi (Persian) translation of the official Python documentation,Python,107,19,33,2025-02-10T00:01:14Z,2026-11-15T23:36:36Z
-942644792,python-docs-ro,python/python-docs-ro,O traducere în românește a documentației Python.,PowerShell,3,4,0,2025-03-04T12:45:13Z,2026-08-27T10:32:44Z
-974364212,pymanager,python/pymanager,The Python Install Manager (for Windows),Python,376,84,25,2025-04-28T16:59:04Z,2026-11-17T08:20:24Z
-1006259285,memory.python.org,python/memory.python.org,A memory benchmarking and analysis tool for CPython development,Python,19,9,9,2025-06-21T21:12:24Z,2026-08-27T10:32:22Z
-1037538655,python-docs-sv,python/python-docs-sv,Sweedish Translation of the Python Documentation,,2,1,0,2025-08-13T18:16:02Z,2026-08-27T10:32:45Z
-1075604713,prebuilt-cpython,python/prebuilt-cpython,Repository for discussing/planning prebuilt binaries of CPython,Python,33,11,3,2025-10-13T18:18:24Z,2026-11-09T18:32:11Z
-1098149642,library-fuzzers,python/library-fuzzers,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib",Python,7,11,18,2025-11-17T10:16:26Z,2026-11-05T08:14:41Z
-1156848641,python-insider-blog,python/python-insider-blog,,Astro,32,14,12,2026-02-13T05:49:21Z,2026-11-10T22:07:19Z
-1266055386,python-docs-pa,python/python-docs-pa,Punjabi (India) translation of the Python Documentation.,,6,4,11,2026-06-11T09:35:22Z,2026-11-12T20:26:41Z
-1361702516,python-docs-de,python/python-docs-de,German translation of the Python Documentation,Python,1,2,0,2026-09-08T17:28:15Z,2026-11-09T06:05:29Z
-1367449019,turtle-translations,python/turtle-translations,Translations of the docstrings of Python's 'turtle' module.,Python,2,2,2,2026-09-12T15:57:14Z,2026-10-17T23:04:04Z
-1376359880,packaging-council,python/packaging-council,Public Records from the Python Packaging Council,,6,4,6,2026-09-18T19:40:04Z,2026-11-20T18:46:36Z
+2293158,metasploit-framework,rapid7/metasploit-framework,Metasploit Framework,Ruby,39852,15120,700,2011-08-30T06:13:20Z,2026-12-20T00:16:00Z
+80757307,metasploit-vulnerability-emulator,rapid7/metasploit-vulnerability-emulator,Created by Jin Qian via the GitHub Connector,Perl,435,110,1,2017-02-02T18:49:46Z,2026-12-19T22:10:56Z
+31382589,metasploit-omnibus,rapid7/metasploit-omnibus,Packaging metasploit-framework with omnibus,Ruby,338,241,35,2015-02-26T18:42:09Z,2026-12-19T21:57:12Z
+66874942,metasploitable3,rapid7/metasploitable3,Metasploitable3 is a VM that is built from the ground up with a large amount of security vulnerabilities.,HTML,5820,1283,75,2016-08-29T19:41:22Z,2026-12-19T16:24:20Z
+15459617,recog,rapid7/recog,"Pattern recognition for hosts, services, and content",Ruby,809,218,36,2013-12-26T20:16:05Z,2026-12-18T17:46:52Z
+28427043,ruby_smb,rapid7/ruby_smb,A native Ruby implementation of the SMB Protocol Family,Ruby,87,91,34,2014-12-24T00:51:22Z,2026-12-18T15:37:58Z
+65577656,rex-core,rapid7/rex-core,Created by David Maloney via the GitHub Connector,Ruby,7,25,2,2016-08-12T19:12:51Z,2026-12-18T07:51:02Z
+621843119,resynth,rapid7/resynth,A network packet synthesis language,Rust,26,3,1,2023-03-31T14:01:53Z,2026-12-17T11:47:51Z
+11476612,le_js,rapid7/le_js,Client-side JavaScript logging library for Logentries,JavaScript,73,75,32,2013-07-17T13:27:49Z,2026-12-16T05:06:17Z
+72448362,IoTSeeker,rapid7/IoTSeeker,Created by Jin Qian via the GitHub Connector,Perl,800,239,4,2016-10-31T15:09:57Z,2026-12-15T00:28:39Z
+38128140,hackazon,rapid7/hackazon,A modern vulnerable web app,HTML,1037,384,15,2015-06-26T18:52:00Z,2026-12-11T21:28:08Z
+18418533,metasploit-payloads,rapid7/metasploit-payloads,Unified repository for different Metasploit Framework payloads,C,2089,734,83,2014-04-03T21:18:24Z,2026-12-11T06:36:25Z
+725003295,Rapid7-Labs,rapid7/Rapid7-Labs,"Rapid7 Labs operates as the division of Rapid7 focused on threat research. It is renowned for providing comprehensive threat intelligence, research and analytics.",Python,120,31,0,2023-11-29T08:35:40Z,2026-12-11T02:30:36Z
+553165842,insightvm-sql-queries,rapid7/insightvm-sql-queries,InsightVM helpful SQL queries,,84,31,0,2022-10-17T20:26:05Z,2026-12-10T08:49:35Z
+26473330,github-connector,rapid7/github-connector,The GitHub Active Directory Connector allows managing GitHub organizations with Active Directory.,Ruby,36,17,14,2014-11-11T06:55:09Z,2026-12-05T13:06:18Z
+436680870,recog-ruby,rapid7/recog-ruby,Recog-Ruby: Pattern Recognition using Rapid7 Recog,Ruby,11,10,2,2021-12-09T16:13:28Z,2026-12-02T18:34:15Z
+1216350024,rapid7-bulk-export-mcp,rapid7/rapid7-bulk-export-mcp,Rapid7 Bulk Export MCP - AI-powered analysis for Rapid7 Command Platform data using MCP (Model Context Protocol) & AgentSkills.,Python,38,7,2,2026-04-20T20:19:33Z,2026-12-02T15:35:54Z
+31543393,mettle,rapid7/mettle,"This is an implementation of a native-code Meterpreter, designed for portability, embeddability, and low resource utilization.",C,495,133,28,2015-03-02T14:14:41Z,2026-12-02T02:02:02Z
+29616337,ssh-badkeys,rapid7/ssh-badkeys,A collection of static SSH keys (public and private) that have made their way into software and hardware products.,,860,120,8,2015-01-21T21:25:45Z,2026-12-01T21:09:56Z
+231417419,insightappsec-threadfix,rapid7/insightappsec-threadfix,Utility used to import InsightAppSec scans into Threadfix,Go,1,5,0,2020-01-02T16:18:27Z,2026-12-01T15:58:15Z
+60723198,rex-powershell,rapid7/rex-powershell,Rex library for dealing with Powershell Scripts,Ruby,55,36,1,2016-06-08T19:04:24Z,2026-12-01T10:27:33Z
+228921022,github-status-checker,rapid7/github-status-checker,Status Checker tool for GitHub. Uses https://www.githubstatus.com/api,Python,7,5,5,2019-12-18T21:02:03Z,2026-11-27T14:54:11Z
+6768615,meterpreter,rapid7/meterpreter,THIS REPO IS OBSOLETE. USE https://github.com/rapid7/metasploit-payloads INSTEAD,C,352,146,23,2012-11-19T22:40:03Z,2026-11-19T18:52:32Z
+60369771,data,rapid7/data,,HTML,48,14,2,2016-06-03T18:37:06Z,2026-11-19T18:04:57Z
+11161754,metasploit-model,rapid7/metasploit-model,"Common code, such as validators and mixins, that are shared between ActiveModels in metasploit-framework and ActiveRecords in metasploit_data_models",Ruby,15,21,1,2013-07-03T21:27:20Z,2026-11-12T13:56:34Z
+27997172,metakitty,rapid7/metakitty,"Metakitty, The Metasploit Resource Portal",TypeScript,19,11,0,2014-12-14T14:44:14Z,2026-11-11T18:13:20Z
+190435635,insightconnect-plugins,rapid7/insightconnect-plugins,"Plugin source code for the InsightConnect SOAR product, developer documentation at https://docs.rapid7.com/insightconnect/getting-started",Python,71,66,30,2019-06-05T17:05:12Z,2026-11-10T14:58:48Z
+95162017,smbj-rpc,rapid7/smbj-rpc,Created by Paul Miseiko via the GitHub Connector,Java,63,31,28,2017-06-22T22:32:33Z,2026-11-03T11:19:52Z
+86614263,vm-automation,rapid7/vm-automation,Created to simplify interactions with virtual machines,Python,89,39,7,2017-03-29T18:09:34Z,2026-11-02T11:49:24Z
+6389506,Websploit-Tests,rapid7/Websploit-Tests,A place for scripts that describe web exploits to live so they can be used in testing,PHP,19,11,0,2012-10-25T15:25:58Z,2026-10-28T19:17:29Z
+41445398,metasploit-omnibus-cache,rapid7/metasploit-omnibus-cache,,Shell,6,20,3,2015-08-26T19:24:59Z,2026-10-26T15:21:47Z
+24233624,jsobfu,rapid7/jsobfu,Obfuscate JavaScript (beyond repair) with Ruby,JavaScript,89,26,2,2014-09-19T14:51:20Z,2026-10-25T12:56:58Z
+14264205,dap,rapid7/dap,Data Analysis Pipeline,Ruby,165,38,4,2013-11-09T20:14:34Z,2026-10-21T18:32:36Z
+3072132,metasploit_data_models,rapid7/metasploit_data_models,"MSF database code, gemified",Ruby,57,58,3,2011-12-30T01:15:12Z,2026-10-21T17:30:39Z
+509467656,insightcloudsec-actions,rapid7/insightcloudsec-actions,,,13,3,0,2022-07-01T13:35:40Z,2026-10-19T13:37:51Z
+14631809,ReflectiveDLLInjection,rapid7/ReflectiveDLLInjection,Reflective DLL injection is a library injection technique in which the concept of reflective programming is employed to perform the loading of a library from memory into a host process.,C,260,80,0,2013-11-22T23:08:02Z,2026-10-15T22:05:25Z
+2622467,nexpose-client,rapid7/nexpose-client,DEPRECATED: Rapid7 Nexpose API client library written in Ruby,Ruby,156,100,27,2011-10-21T19:04:49Z,2026-10-10T16:19:02Z
+101696356,nexpose-resources,rapid7/nexpose-resources,"Scripts, SQL queries, and other resources for Nexpose",Ruby,32,21,5,2017-08-28T23:16:18Z,2026-10-09T20:00:34Z
+2622496,msfrpc-client,rapid7/msfrpc-client,Rapid7 Metasploit API client library written in Ruby,Ruby,27,17,1,2011-10-21T19:08:43Z,2026-10-02T22:24:52Z
+30250789,docker-logentries,rapid7/docker-logentries,"Forward all your Docker logs to logentries, like a breeze",JavaScript,107,56,20,2015-02-03T15:54:00Z,2026-10-02T19:57:13Z
+2737327,warvox,rapid7/warvox,,Ruby,209,55,14,2011-11-08T21:34:07Z,2026-10-02T19:55:48Z
+192946795,icon-integrations-validators,rapid7/icon-integrations-validators,Validator tooling for InsightConnection integrations,Python,9,2,2,2019-06-20T15:42:17Z,2026-10-01T09:31:56Z
+145603489,recog-java,rapid7/recog-java,Recog java,Java,15,9,1,2018-08-21T18:27:20Z,2026-09-23T13:56:00Z
+18333614,metasploit-concern,rapid7/metasploit-concern,Loads `ActiveSupport::Concern`s from `app/concerns` and and includes them in the appropriate class using `ActiveSupport.on_load(<underscored_class_name>)`.,Ruby,5,11,0,2014-04-01T15:06:48Z,2026-09-18T11:33:54Z
+298662648,terraform-provider-rapid7,rapid7/terraform-provider-rapid7,Rapid7 Terraform Provider,,2,0,1,2020-09-25T19:29:50Z,2026-09-16T09:50:38Z
+53071356,myBFF,rapid7/myBFF,myBFF - a Brute Force Framework,Python,147,28,1,2016-03-03T17:56:13Z,2026-09-12T21:47:01Z
+5966552,re2-java,rapid7/re2-java,re2 for Java,Java,29,21,0,2012-09-26T13:54:37Z,2026-09-12T09:10:58Z
+28623011,sonar,rapid7/sonar,Project Sonar,,241,23,4,2014-12-30T08:13:15Z,2026-09-05T10:12:23Z
+10631618,metasploit-javapayload,rapid7/metasploit-javapayload,THIS REPO IS OBSOLETE. USE https://github.com/rapid7/metasploit-payloads INSTEAD,Java,94,80,7,2013-06-11T21:47:38Z,2026-09-03T19:27:27Z
+1020332036,r7-surcom-connectors,rapid7/r7-surcom-connectors,Source code for Rapid7 Surface Command Connectors,Python,6,2,0,2025-07-15T17:43:17Z,2026-09-03T15:24:31Z
+63981552,rex-bin_tools,rapid7/rex-bin_tools,Created by David Maloney via the GitHub Connector,Ruby,15,13,0,2016-07-22T20:33:37Z,2026-08-26T23:02:01Z
+852638868,prism-ids,rapid7/prism-ids,A suricata rule compiler and checker Created by Gianni Tedesco via the GitHub Connector,,0,1,0,2024-09-05T06:47:56Z,2026-08-13T13:59:38Z
+139484865,FullAutoOSINT,rapid7/FullAutoOSINT,,Python,21,10,1,2018-07-02T19:23:05Z,2026-08-13T12:33:38Z
+932342066,kafka_exporter,rapid7/kafka_exporter,Kafka exporter for Prometheus,Go,1,1,3,2025-02-13T18:57:18Z,2026-08-13T12:33:07Z
+613477663,go-winio,rapid7/go-winio,Win32 IO-related utilities for Go,Go,1,1,0,2023-03-13T16:38:03Z,2026-08-13T12:32:25Z
+154325340,go-get-proxied,rapid7/go-get-proxied,Cross platform retrieval of system proxy configurations,Go,68,28,6,2018-10-23T12:36:46Z,2026-08-13T12:31:43Z
+450473591,insightappsec-scan-github-actions,rapid7/insightappsec-scan-github-actions,,JavaScript,12,11,12,2022-01-21T11:58:20Z,2026-08-12T10:15:11Z
+64708798,mimikatz,rapid7/mimikatz,A little tool to play with Windows security,C,53,26,0,2016-08-01T23:37:41Z,2026-08-07T12:55:06Z
+228441848,community-id-java,rapid7/community-id-java,A Java implementation of the Community ID flow hashing standard,Java,2,1,9,2019-12-16T17:42:37Z,2026-08-05T18:18:33Z
+934908580,iceberg,rapid7/iceberg,Apache Iceberg,,2,0,3,2025-02-18T15:45:42Z,2026-08-03T21:03:26Z
+66590221,rex-socket,rapid7/rex-socket,The Rex Socket Abstraction Library,Ruby,13,37,7,2016-08-25T20:18:09Z,2026-07-29T10:33:14Z
+261897221,akheron-proxy,rapid7/akheron-proxy,UART proxy tool for inter-chip analysis.,Python,24,9,0,2020-05-06T22:58:31Z,2026-07-16T00:36:04Z
+93518859,r7insight_dotnet,rapid7/r7insight_dotnet,dotnet logging support for InsightOps,C#,4,10,3,2017-06-06T13:00:28Z,2026-07-10T04:59:11Z
+37337029,windows_error,rapid7/windows_error,,Ruby,5,8,1,2015-06-12T18:11:01Z,2026-07-09T22:28:28Z
+60911902,libeio,rapid7/libeio,fixes for http://software.schmorp.de/pkg/libeio.html,C,2,4,0,2016-06-11T14:50:24Z,2026-07-06T11:53:37Z
+19549889,metasploit-version,rapid7/metasploit-version,Shared examples for testing that the version of gems follow semantic naming rule tied to the branch and tag.,Gherkin,3,2,0,2014-05-07T20:49:22Z,2026-07-05T23:10:21Z
+148638306,appspider-pentestkit,rapid7/appspider-pentestkit,Created by Denis Podgurskiy via the GitHub Connector,JavaScript,14,5,0,2018-09-13T13:01:08Z,2026-07-04T09:59:53Z
+270707703,nmap,rapid7/nmap,Nmap - the Network Mapper. Github mirror of official SVN repository.,Lua,8,6,0,2020-06-08T14:51:39Z,2026-07-02T07:18:48Z
+25950435,embedded-tools,rapid7/embedded-tools,,AGS Script,155,43,0,2014-10-30T02:04:30Z,2026-06-29T09:35:21Z
+252832456,attackerkb,rapid7/attackerkb,Repo for creating-and-tracking issues related to AttackerKB,,13,3,56,2020-04-03T20:20:55Z,2026-06-28T07:54:55Z
+75674138,metasploit-aggregator,rapid7/metasploit-aggregator,Created by Jeffrey Martin via the GitHub Connector,Ruby,50,13,4,2016-12-05T23:03:26Z,2026-06-23T09:42:37Z
+2011301,le_node,rapid7/le_node,Node module for logentries.com,JavaScript,107,60,13,2011-07-07T09:03:52Z,2026-06-20T08:34:30Z
+246847299,presales-engineering,rapid7/presales-engineering,,Shell,15,2,2,2020-03-12T13:54:25Z,2026-06-18T07:21:40Z
+68215950,rex-encoder,rapid7/rex-encoder,Rex library providing the basis for all of the polymorphic encoders that Metasploit uses for payload encoding,Ruby,8,11,0,2016-09-14T14:58:49Z,2026-06-03T22:03:32Z
+25319049,DLLHijackAuditKit,rapid7/DLLHijackAuditKit,This toolkit detects applications vulnerable to DLL hijacking (released in 2010),JavaScript,54,22,1,2014-10-16T19:53:57Z,2026-06-02T23:24:49Z
+2334320,le_java,rapid7/le_java,Direct logging support for Java language,Java,30,34,14,2011-09-06T12:47:17Z,2026-06-01T04:27:12Z
+18219900,metasploit-credential,rapid7/metasploit-credential,"Code for modeling and managing credentials in Metasploit, implemented as a Rails Engine",Ruby,30,37,5,2014-03-28T17:08:06Z,2026-05-28T22:16:18Z
+1245704606,LicenseFinder,rapid7/LicenseFinder,Find licenses for your project's dependencies.,,0,0,0,2026-05-21T13:27:26Z,2026-05-21T13:27:27Z
+17722722,metasm,rapid7/metasm,This is a mirror of the mercurial repository for metasm,Ruby,4,9,2,2014-03-13T19:11:56Z,2026-05-20T12:43:36Z
+60721474,rex-text,rapid7/rex-text,Rex library for text generation and manipulation,Ruby,21,40,2,2016-06-08T18:40:02Z,2026-05-18T13:36:32Z
+31133423,rb-readline,rapid7/rb-readline,Pure-Ruby Readline Implementation,Ruby,0,3,0,2015-02-21T17:23:39Z,2026-05-16T11:36:37Z
+335403145,armor,rapid7/armor,This repository is no longer supported,Java,9,3,10,2021-02-02T19:39:12Z,2026-05-08T17:50:26Z
+146628315,pdf-renderer,rapid7/pdf-renderer,Golang based app that will render an html page and create a pdf.,Go,27,9,0,2018-08-29T16:30:28Z,2026-05-08T17:50:26Z
+31396697,meterpreter-deps,rapid7/meterpreter-deps,,C,6,6,1,2015-02-27T00:51:54Z,2026-05-08T17:50:24Z
+97618993,metasploit-baseline-builder,rapid7/metasploit-baseline-builder,Created by Jeffrey Martin via the GitHub Connector,Python,27,19,6,2017-07-18T16:08:32Z,2026-05-08T17:50:22Z
+26546862,sonar-client,rapid7/sonar-client,,Ruby,23,8,4,2014-11-12T17:12:09Z,2026-05-08T17:50:21Z
+642444541,datahub-actions,rapid7/datahub-actions,DataHub Actions is a framework for responding to changes to your DataHub Metadata Graph in real time.,Python,3,1,0,2023-05-18T15:22:47Z,2026-05-08T17:50:19Z
+577493610,insightvm-api-examples,rapid7/insightvm-api-examples,Created by Ivan Quintanilla via the GitHub Connector,Python,22,2,1,2022-12-12T21:32:22Z,2026-05-08T17:50:18Z
+94874742,r7insight_python,rapid7/r7insight_python,Python logging support for InsightOps,Python,2,9,3,2017-06-20T09:38:23Z,2026-05-08T17:50:17Z
+92946522,r7insight_ruby,rapid7/r7insight_ruby,Ruby logging support for InsightOps,Ruby,5,11,2,2017-05-31T13:09:07Z,2026-05-08T17:50:17Z
+134271709,r7insight_php,rapid7/r7insight_php,PHP logging support for InsightOps,PHP,2,3,0,2018-05-21T13:17:42Z,2026-05-08T17:50:16Z
+123019777,komand-pymetasploit,rapid7/komand-pymetasploit,A full-fledged msfrpc library for Metasploit framework.,Python,6,4,0,2018-02-26T19:30:30Z,2026-05-08T17:50:15Z
+932341366,debezium-operator,rapid7/debezium-operator,,Java,1,1,1,2025-02-13T18:55:50Z,2026-05-08T17:50:14Z
+106723678,komand-python-whois,rapid7/komand-python-whois,Fork of https://code.google.com/p/python-whois/ project. This fork adds the remainder of the WHOIS information to the Domain class.,Python,3,3,0,2017-10-12T17:22:29Z,2026-05-08T17:50:14Z
+923190142,debezium-server,rapid7/debezium-server,Debezium Server runtime for standalone execution of Debezium connectors,Java,1,1,4,2025-01-27T19:41:47Z,2026-05-08T17:50:13Z
+1070838062,idr-collector-image-eula,rapid7/idr-collector-image-eula,"Repository for holding the SIEM collector EULA, to be referenced at https://hub.docker.com/r/rapid7/idr-collector Created by Thom Holmes via the GitHub Connector",,1,1,0,2025-10-06T13:59:06Z,2026-05-08T17:50:10Z
+207851040,insightappsec-azure-devops-extension,rapid7/insightappsec-azure-devops-extension,Rapid7 InsightAppSec Extension for Azure DevOps,TypeScript,11,7,9,2019-09-11T15:54:22Z,2026-05-08T17:50:09Z
+92946475,r7insight_js,rapid7/r7insight_js,Client-side JavaScript logging library for InsightOps,JavaScript,11,21,0,2017-05-31T13:08:42Z,2026-05-08T17:50:08Z
+86796573,r7insight_java,rapid7/r7insight_java,Java logging support for InsightOps,Java,9,14,0,2017-03-31T08:29:11Z,2026-05-08T17:50:08Z
+95443633,r7insight_docker,rapid7/r7insight_docker,Docker logging support for InsightOps,JavaScript,8,7,1,2017-06-26T12:21:45Z,2026-05-08T17:50:07Z
